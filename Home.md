@@ -43,3 +43,6 @@ StudyCards делает это автоматически из уже готов
 
 - Репозиторий: https://github.com/hh45j/project
 - Wiki: https://github.com/hh45j/project/wiki
+
+[Команда (Team)](Team)
+[Процесс разработки (Development)](Development)
