@@ -52,3 +52,4 @@ StudyCards делает это автоматически из уже готов
 - [[Non‐functional‐requirements]]
 - [[Architecture]]
 - [[WBS]]
+- [[Backlog]]
