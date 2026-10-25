@@ -51,3 +51,4 @@ StudyCards делает это автоматически из уже готов
 - [[Requirements]]
 - [[Non‐functional‐requirements]]
 - [[Architecture]]
+- [[WBS]]
