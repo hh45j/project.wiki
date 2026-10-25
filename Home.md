@@ -46,3 +46,7 @@ StudyCards делает это автоматически из уже готов
 
 [Команда (Team)](Team)
 [Процесс разработки (Development)](Development)
+
+## Планирование проекта
+- [[Requirements]]
+- [[Non-functional-requirements]]
