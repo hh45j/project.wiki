@@ -50,3 +50,4 @@ StudyCards делает это автоматически из уже готов
 ## Планирование проекта
 - [[Requirements]]
 - [[Non‐functional‐requirements]]
+- [[Architecture]]
