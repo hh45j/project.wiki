@@ -37,5 +37,6 @@ E = (O + 4M + P) / 6, σ = (P − O) / 6. Значения в человеко-�
 - GitHub Project: https://github.com/users/hh45j/projects/1 (вкладки «Road Map», «Blocked Tasks», «Текущий спринт»)
 - Задачи критического пути: [#5](https://github.com/hh45j/project/issues/5), [#6](https://github.com/hh45j/project/issues/6), [#8](https://github.com/hh45j/project/issues/8), [#9](https://github.com/hh45j/project/issues/9), [#11](https://github.com/hh45j/project/issues/11), [#12](https://github.com/hh45j/project/issues/12)
 - Майлстоуны: https://github.com/hh45j/project/milestones
+- Road Map: https://github.com/users/hh45j/projects/1/views/7
 
 См. также: [[Backlog]], [[WBS]]
