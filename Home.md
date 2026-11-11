@@ -53,3 +53,4 @@ StudyCards делает это автоматически из уже готов
 - [[Architecture]]
 - [[WBS]]
 - [[Backlog]]
+- [[Estimation]]
