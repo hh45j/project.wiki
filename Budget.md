@@ -1,86 +1,103 @@
 <html>
 <body>
-<!--StartFragment--><pre style="color: rgb(0, 0, 0); font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code class="language-markdown"># Budget
-
-## Google Sheets
-
-</code></pre><p style="color: rgb(0, 0, 0); font-family: ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a href="https://docs.google.com/spreadsheets/d/1kaxFEQ3_JofKIWMmFZUytZa1ORqnWZvdfwpDrTCeabo/edit" style="color: rgb(13, 13, 13);">StudyCards — Бюджет</a></p><p style="color: rgb(0, 0, 0); font-family: ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Таблица открыта для просмотра по ссылке.</p><h2 style="color: rgb(0, 0, 0); font-family: ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Состав таблицы</h2>
-Лист | Содержание
+<!--StartFragment--><h1><span>Budget — Бюджет проекта StudyCards</span></h1><h2><span>1. Описание бюджета</span></h2><p><span>StudyCards — учебный проект для создания карточек «вопрос–ответ» из Markdown-конспектов с возможностью тренировки и отслеживания статистики.</span></p><p><span>Бюджет проекта рассчитан методом «снизу вверх» (Bottom-Up Estimation). Для каждой задачи из GitHub Projects используются оценки трудозатрат в часах (Estimate), назначенная роль специалиста и стоимость одного часа работы.</span></p><p><strong><span>Таблица бюджета:</span></strong><span> </span><a href="ВСТАВИТЬ_ССЫЛКУ_НА_GOOGLE_ТАБЛИЦУ"><span>StudyCards — Бюджет</span></a></p><h2><span>2. Структура бюджета</span></h2><p><span>Документ Google Sheets содержит семь листов:</span></p>
+Лист | Назначение
 -- | --
-Ставки | Стоимость часа аналитика, программиста и технического специалиста
-Задачи | Задачи проекта, этапы, оценки в часах, ставки и стоимость
-Этапы | Суммарные часы и стоимость по этапам жизненного цикла
-Специалисты | Распределение часов и стоимости по ролям
-Доходы | План поступления средств по кварталам
-ДДС | Остатки, поступления, платежи и баланс по кварталам
-EVM | Показатели освоенного объёма для контрольной точки
+Ставки | Почасовые ставки специалистов
+Задачи | Перечень задач, трудозатраты и стоимость
+Этапы | Распределение часов и стоимости по этапам жизненного цикла
+Специалисты | Распределение трудозатрат специалистов по этапам
+Доходы | Плановые источники финансирования
+ДДС | Движение денежных средств по кварталам
+EVM | Анализ освоенного объёма, сроков и стоимости
 
-<p style="color: rgb(0, 0, 0); font-family: ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong>Вывод:</strong> на выбранной контрольной точке проект отстаёт от графика и имеет перерасход. Значения EVM приведены как учебная модель.</p><h2 style="color: rgb(0, 0, 0); font-family: ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">GitHub Project и сверка часов</h2><p style="color: rgb(0, 0, 0); font-family: ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a href="https://github.com/users/hh45j/projects/1/views/9" style="color: rgb(13, 13, 13);">Открыть GitHub Project</a></p><p style="color: rgb(0, 0, 0); font-family: ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Для сверки бюджета с бэклогом в GitHub Project используется поле <code>Phase</code>; в Insights строится график суммы <code>Estimate</code> по этапам.</p><!--EndFragment-->
+<h2><span>3. Расчёт стоимости проекта</span></h2><p><span>Для расчёта приняты следующие учебные ставки:</span></p><ul><li><p><span>Аналитик — 800 руб./час.</span></p></li><li><p><span>Программист — 1000 руб./час.</span></p></li><li><p><span>Технический специалист — 700 руб./час.</span></p></li></ul><p><span>Стоимость каждой задачи рассчитывается по формуле:</span></p><p><strong><span>Стоимость = Estimate × Ставка специалиста.</span></strong></p><p><span>Плановая стоимость MVP составляет </span><strong><span>46 840 руб.</span></strong></p><p><span>Графический интерфейс (задача #21) имеет приоритет Won't have и исключён из текущего бюджета MVP, поскольку его реализация отложена.</span></p><p><span>При изменении ставок или трудозатрат итоговая стоимость автоматически пересчитывается.</span></p><h2><span>4. Распределение затрат</span></h2><p><span>Трудозатраты распределены по четырём этапам жизненного цикла:</span></p><ol start="1"><li><p><span>Analysis — анализ требований.</span></p></li><li><p><span>Design — проектирование.</span></p></li><li><p><span>Implementation — программирование.</span></p></li><li><p><span>Testing — тестирование.</span></p></li></ol><p><span>Распределение рассчитано по задачам GitHub Project. Фактические доли этапов сравниваются с рекомендованными эвристиками. Возможные отклонения обусловлены небольшим масштабом учебного проекта и преобладанием задач программирования.</span></p><h2><span>5. Доходы и движение денежных средств</span></h2><p><span>В рамках учебной модели основным источником финансирования являются собственные средства команды.</span></p><p><span>На листе «Доходы» приведены плановые поступления по кварталам.</span></p><p><span>На листе «ДДС» рассчитаны начальные остатки, поступления, платежи и конечные остатки денежных средств.</span></p><p><span>Отрицательный баланс автоматически подсвечивается красным цветом.</span></p><h2><span>6. Earned Value Management (EVM)</span></h2><p><span>Для анализа проекта используется учебная контрольная точка:</span></p><ul><li><p><span>Плановый объём работ — 50%.</span></p></li><li><p><span>Освоенный объём — 45%.</span></p></li><li><p><span>Фактические затраты — 42 000 руб. (модельное допущение).</span></p></li></ul><p><span>Используются показатели:</span></p><ul><li><p><span>PV — плановая стоимость запланированных работ.</span></p></li><li><p><span>EV — плановая стоимость выполненных работ.</span></p></li><li><p><span>AC — фактические затраты.</span></p></li><li><p><span>SV = EV − PV.</span></p></li><li><p><span>CV = EV − AC.</span></p></li><li><p><span>SPI = EV / PV.</span></p></li><li><p><span>CPI = EV / AC.</span></p></li></ul><p><span>При данных допущениях SPI = 0,90, CPI ≈ 0,50. Это означает отставание от планового объёма и превышение затрат относительно стоимости выполненных работ.</span></p><p><span>Показатели EVM носят демонстрационный характер и не являются подтверждёнными фактическими расходами.</span></p><h2><span>7. Сверка с GitHub Insights</span></h2><p><span>Источник оценок трудозатрат — поле Estimate в GitHub Project.</span></p><p></p><!--EndFragment-->
 </body>
-</html># Budget
+</html># Budget — Бюджет проекта StudyCards
 
-## Google Sheets
+## 1. Описание бюджета
 
-[StudyCards — Бюджет](https://docs.google.com/spreadsheets/d/1kaxFEQ3_JofKIWMmFZUytZa1ORqnWZvdfwpDrTCeabo/edit)
+StudyCards — учебный проект для создания карточек «вопрос–ответ» из Markdown-конспектов с возможностью тренировки и отслеживания статистики.
 
-Таблица открыта для просмотра по ссылке.
+Бюджет проекта рассчитан методом «снизу вверх» (Bottom-Up Estimation). Для каждой задачи из GitHub Projects используются оценки трудозатрат в часах (Estimate), назначенная роль специалиста и стоимость одного часа работы.
 
-Состав таблицы
-Лист	Содержание
-Ставки	Стоимость часа аналитика, программиста и технического специалиста
-Задачи	Задачи проекта, этапы, оценки в часах, ставки и стоимость
-Этапы	Суммарные часы и стоимость по этапам жизненного цикла
-Специалисты	Распределение часов и стоимости по ролям
-Доходы	План поступления средств по кварталам
-ДДС	Остатки, поступления, платежи и баланс по кварталам
-EVM	Показатели освоенного объёма для контрольной точки
-Ставки и общий бюджет
-Специалист	Ставка, ₽/ч
-Аналитик	800
-Программист	1 000
-Технический специалист	700
-Расчётная трудоёмкость проекта — 91 человеко-час, общая стоимость — 86 840 ₽. Стоимость каждой задачи рассчитывается как количество часов, умноженное на ставку назначенного специалиста.
+**Таблица бюджета:** [[StudyCards — Бюджет](https://github.com/hh45j/project/wiki/Budget/%D0%92%D0%A1%D0%A2%D0%90%D0%92%D0%98%D0%A2%D0%AC_%D0%A1%D0%A1%D0%AB%D0%9B%D0%9A%D0%A3_%D0%9D%D0%90_GOOGLE_%D0%A2%D0%90%D0%91%D0%9B%D0%98%D0%A6%D0%A3)](ВСТАВИТЬ_ССЫЛКУ_НА_GOOGLE_ТАБЛИЦУ)
 
-Распределение по этапам
-Этап	Часы	Доля трудозатрат	Стоимость, ₽	Ориентир
-Анализ	2,2	2,42 %	1 760	8–10 %
-Проектирование	4,2	4,62 %	3 360	14–22 %
-Программирование	75	82,42 %	75 000	41–46 %
-Тестирование	9,6	10,55 %	6 720	24–27 %
-Итого	91	100 %	86 840	—
-Доли отличаются от ориентиров: основная часть бэклога относится к программированию. В частности, на отложенный графический интерфейс заложено 40 часов. Для небольшого учебного проекта анализ, проектирование и тестирование занимают меньшую долю.
+## 2. Структура бюджета
 
-Распределение по специалистам
-Специалист	Часы	Доля часов	Стоимость, ₽
-Аналитик	6,4	7,03 %	5 120
-Программист	75	82,42 %	75 000
-Технический специалист	9,6	10,55 %	6 720
-Итого	91	100 %	86 840
-Доходы и движение денежных средств
-В учебной модели не заложены продажи, кредиты, гранты и инвестиции. Источник поступлений — собственные средства команды, всего 90 000 ₽ за четыре квартала.
+Документ Google Sheets содержит семь листов:
 
-Показатель, ₽	I кв.	II кв.	III кв.	IV кв.
-Остаток на начало периода	0	5 000	−5 000	−10 000
-Поступления	30 000	20 000	20 000	20 000
-Платежи	25 000	30 000	25 000	6 840
-Баланс на конец периода	5 000	−5 000	−10 000	3 160
-Отрицательный баланс во II и III кварталах показывает временный кассовый дефицит.
+| Лист | Назначение |
+|---|---|
+| Ставки | Почасовые ставки специалистов |
+| Задачи | Перечень задач, трудозатраты и стоимость |
+| Этапы | Распределение часов и стоимости по этапам жизненного цикла |
+| Специалисты | Распределение трудозатрат специалистов по этапам |
+| Доходы | Плановые источники финансирования |
+| ДДС | Движение денежных средств по кварталам |
+| EVM | Анализ освоенного объёма, сроков и стоимости |
 
-EVM
-Показатели рассчитаны для учебной контрольной точки: плановый объём — 50 %, освоенный объём принят равным 45 %. Фактические затраты — модельное допущение.
+## 3. Расчёт стоимости проекта
 
-Показатель	Значение, ₽ или коэффициент	Интерпретация
-BAC	86 840 ₽	Полная плановая стоимость проекта
-PV	43 420 ₽	Плановая стоимость работ к контрольной точке
-EV	39 078 ₽	Плановая стоимость выполненных работ
-AC	42 000 ₽	Модельные фактические затраты
-SV = EV − PV	−4 342 ₽	Отставание от плана
-CV = EV − AC	−2 922 ₽	Затраты выше освоенного объёма
-SPI = EV / PV	0,90	Проект отстаёт от графика
-CPI = EV / AC	0,93	Стоимость работ выше плановой
-Вывод: на выбранной контрольной точке проект отстаёт от графика и имеет перерасход. Значения EVM приведены как учебная модель.
+Для расчёта приняты следующие учебные ставки:
 
-GitHub Project и сверка часов
-[Открыть GitHub Project](https://github.com/users/hh45j/projects/1/views/9)
+- Аналитик — 800 руб./час.
+- Программист — 1000 руб./час.
+- Технический специалист — 700 руб./час.
 
-Для сверки бюджета с бэклогом в GitHub Project используется поле Phase; в Insights строится график суммы Estimate по этапам.
+Стоимость каждой задачи рассчитывается по формуле:
+
+**Стоимость = Estimate × Ставка специалиста.**
+
+Плановая стоимость MVP составляет **46 840 руб.**
+
+Графический интерфейс (задача #21) имеет приоритет Won't have и исключён из текущего бюджета MVP, поскольку его реализация отложена.
+
+При изменении ставок или трудозатрат итоговая стоимость автоматически пересчитывается.
+
+## 4. Распределение затрат
+
+Трудозатраты распределены по четырём этапам жизненного цикла:
+
+1. Analysis — анализ требований.
+2. Design — проектирование.
+3. Implementation — программирование.
+4. Testing — тестирование.
+
+Распределение рассчитано по задачам GitHub Project. Фактические доли этапов сравниваются с рекомендованными эвристиками. Возможные отклонения обусловлены небольшим масштабом учебного проекта и преобладанием задач программирования.
+
+## 5. Доходы и движение денежных средств
+
+В рамках учебной модели основным источником финансирования являются собственные средства команды.
+
+На листе «Доходы» приведены плановые поступления по кварталам.
+
+На листе «ДДС» рассчитаны начальные остатки, поступления, платежи и конечные остатки денежных средств.
+
+Отрицательный баланс автоматически подсвечивается красным цветом.
+
+## 6. Earned Value Management (EVM)
+
+Для анализа проекта используется учебная контрольная точка:
+
+- Плановый объём работ — 50%.
+- Освоенный объём — 45%.
+- Фактические затраты — 42 000 руб. (модельное допущение).
+
+Используются показатели:
+
+- PV — плановая стоимость запланированных работ.
+- EV — плановая стоимость выполненных работ.
+- AC — фактические затраты.
+- SV = EV − PV.
+- CV = EV − AC.
+- SPI = EV / PV.
+- CPI = EV / AC.
+
+При данных допущениях SPI = 0,90, CPI ≈ 0,50. Это означает отставание от планового объёма и превышение затрат относительно стоимости выполненных работ.
+
+Показатели EVM носят демонстрационный характер и не являются подтверждёнными фактическими расходами.
+
+## 7. Сверка с GitHub Insights
+
+Источник оценок трудозатрат — поле Estimate в GitHub Project.
