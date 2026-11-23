@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1><span>Budget — Бюджет проекта StudyCards</span></h1><h2><span>1. Описание бюджета</span></h2><p><span>StudyCards — учебный проект для создания карточек «вопрос–ответ» из Markdown-конспектов с возможностью тренировки и отслеживания статистики.</span></p><p><span>Бюджет проекта рассчитан методом «снизу вверх» (Bottom-Up Estimation). Для каждой задачи из GitHub Projects используются оценки трудозатрат в часах (Estimate), назначенная роль специалиста и стоимость одного часа работы.</span></p><p><strong><span>Таблица бюджета:</span></strong><span> </span><a href="ВСТАВИТЬ_ССЫЛКУ_НА_GOOGLE_ТАБЛИЦУ"><span>StudyCards — Бюджет</span></a></p><h2><span>2. Структура бюджета</span></h2><p><span>Документ Google Sheets содержит семь листов:</span></p>
+<!--StartFragment--><h1><span>Budget — Бюджет проекта StudyCards</span></h1><h2><span>1. Описание бюджета</span></h2><p><span>StudyCards — учебный проект для создания карточек «вопрос–ответ» из Markdown-конспектов с возможностью тренировки и отслеживания статистики.</span></p><p><span>Бюджет проекта рассчитан методом «снизу вверх» (Bottom-Up Estimation). Для каждой задачи из GitHub Projects используются оценки трудозатрат в часах (Estimate), назначенная роль специалиста и стоимость одного часа работы.</span></p><p><strong><span>Таблица бюджета:</span></strong><span> </span><a href="[ВСТАВИТЬ_ССЫЛКУ_НА_GOOGLE_ТАБЛИЦУ](https://docs.google.com/spreadsheets/d/1ovs4Dv5CQiOHr40_PCfk8t092-vipTbWz647AkR0IWg/edit?usp=sharing)"><span>StudyCards — Бюджет</span></a></p><h2><span>2. Структура бюджета</span></h2><p><span>Документ Google Sheets содержит семь листов:</span></p>
 Лист | Назначение
 -- | --
 Ставки | Почасовые ставки специалистов
@@ -21,7 +21,7 @@ StudyCards — учебный проект для создания карточ�
 
 Бюджет проекта рассчитан методом «снизу вверх» (Bottom-Up Estimation). Для каждой задачи из GitHub Projects используются оценки трудозатрат в часах (Estimate), назначенная роль специалиста и стоимость одного часа работы.
 
-**Таблица бюджета:** [[StudyCards — Бюджет](https://github.com/hh45j/project/wiki/Budget/%D0%92%D0%A1%D0%A2%D0%90%D0%92%D0%98%D0%A2%D0%AC_%D0%A1%D0%A1%D0%AB%D0%9B%D0%9A%D0%A3_%D0%9D%D0%90_GOOGLE_%D0%A2%D0%90%D0%91%D0%9B%D0%98%D0%A6%D0%A3)](ВСТАВИТЬ_ССЫЛКУ_НА_GOOGLE_ТАБЛИЦУ)
+**Таблица бюджета:** [[StudyCards — Бюджет](https://github.com/hh45j/project/wiki/Budget/%D0%92%D0%A1%D0%A2%D0%90%D0%92%D0%98%D0%A2%D0%AC_%D0%A1%D0%A1%D0%AB%D0%9B%D0%9A%D0%A3_%D0%9D%D0%90_GOOGLE_%D0%A2%D0%90%D0%91%D0%9B%D0%98%D0%A6%D0%A3)](https://docs.google.com/spreadsheets/d/1ovs4Dv5CQiOHr40_PCfk8t092-vipTbWz647AkR0IWg/edit?usp=sharing)
 
 ## 2. Структура бюджета
 
